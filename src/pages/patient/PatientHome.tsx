@@ -52,7 +52,7 @@ export const PatientHome = () => {
             <Button size="sm" className="bg-purple-600 hover:bg-purple-700" asChild>
               <Link to="/patient/voice">
                 <Mic className="w-4 h-4 mr-2" />
-                Ask Assistant
+                {t('voice.askAssistant')}
               </Link>
             </Button>
           </div>
@@ -152,9 +152,11 @@ export const PatientHome = () => {
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <Button variant="outline" className="h-20 flex flex-col gap-2">
-              <QrCode className="w-6 h-6" />
-              <span className="text-sm">{t('home.checkIn')}</span>
+            <Button variant="outline" className="h-20 flex flex-col gap-2" asChild>
+              <Link to="/patient/checkin">
+                <QrCode className="w-6 h-6" />
+                <span className="text-sm">{t('home.checkIn')}</span>
+              </Link>
             </Button>
             
             <Button variant="outline" className="h-20 flex flex-col gap-2" asChild>
@@ -167,7 +169,7 @@ export const PatientHome = () => {
             <Button variant="outline" className="h-20 flex flex-col gap-2" asChild>
               <Link to="/patient/appointments/book">
                 <Calendar className="w-6 h-6" />
-                <span className="text-sm">Book Appointment</span>
+                <span className="text-sm">{t('appointments.bookNew')}</span>
               </Link>
             </Button>
           </div>

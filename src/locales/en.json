@@ -19,7 +19,12 @@
     "retry": "Retry",
     "skip": "Skip for now",
     "takeMed": "Take now",
-    "reschedule": "Reschedule"
+    "reschedule": "Reschedule",
+    "copy": "Copy",
+    "generateLink": "Generate Link",
+    "addToCalendar": "Add to Calendar",
+    "back": "Back",
+    "saveToWallet": "Save to Wallet"
   },
   "home": {
     "carePlan": "My Care Plan",
@@ -63,7 +68,9 @@
     "rate": "Rate Visit",
     "facility": "Choose Hospital",
     "doctor": "Choose Doctor",
-    "datetime": "Pick Date & Time"
+    "datetime": "Pick Date & Time",
+    "slots": "Available Slots",
+    "confirmed": "Appointment Confirmed"
   },
   "auth": {
     "login": "Log In",
@@ -94,7 +101,10 @@
     "holdToTalk": "Hold to talk",
     "quickActions": "Quick Actions",
     "myPrescriptions": "My Prescriptions",
-    "explainReport": "Explain Last Report"
+    "explainReport": "Explain Last Report",
+    "assistant": "Voice Assistant",
+    "placeholder": "Ask about your medicines, reports or appointments",
+    "askAssistant": "Ask Assistant"
   },
   "offline": {
     "banner": "You are offline. Some features may not work.",
@@ -108,5 +118,49 @@
     "conditions": "Medical Conditions",
     "contacts": "Emergency Contacts",
     "call": "Call"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome to HealthCard",
+      "content": "Your digital health companion. Access medical records, track medications, and stay connected."
+    },
+    "privacy": {
+      "title": "Your Privacy Matters",
+      "content": "You control who sees your health information. Share only what you want."
+    },
+    "notifications": {
+      "title": "Stay Informed",
+      "content": "Get reminders for medications and appointments. Never miss important updates."
+    },
+    "voice": {
+      "title": "Voice Assistant",
+      "content": "Get help using voice commands. Ask about your medicines, reports, and more."
+    },
+    "enableNotifications": "Enable notifications",
+    "enableVoice": "Enable voice assistant"
+  },
+  "share": {
+    "ready": "Share link ready",
+    "readyDesc": "Use QR or copy the link",
+    "labsDesc": "Blood work and panels",
+    "imagingDesc": "X-rays, scans",
+    "consultationsDesc": "Visit summaries",
+    "prescriptionsDesc": "Medication lists",
+    "expiresIn": "Link Expires In",
+    "days": "days",
+    "privacyTitle": "Privacy",
+    "privacyDesc": "Only people with the link or QR can view the selected records. You can stop sharing anytime.",
+    "link": "Share Link",
+    "expiresInText": "Expires in {days} days",
+    "qr": "QR",
+    "hideQR": "Hide QR",
+    "showQR": "Show Fullscreen QR"
+  },
+  "checkin": {
+    "subtitle": "Show this at the hospital reception to check-in quickly"
+  },
+  "profile": {
+    "name": "Name",
+    "abha": "ABHA"
   }
 }

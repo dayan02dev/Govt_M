@@ -5,6 +5,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Switch } from '@/components/ui/switch';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from '@/hooks/useTranslation';
+import { LanguageToggle } from '@/components/patient/LanguageToggle';
 
 const onboardingSteps = [
   {
@@ -74,24 +75,14 @@ export const PatientOnboarding = () => {
               <Icon className="w-10 h-10 text-primary" />
             </div>
 
-            <h1 className="text-2xl font-bold mb-4">
-              {currentStep === 0 ? "Welcome to HealthCard" : 
-               currentStep === 1 ? "Your Privacy Matters" :
-               currentStep === 2 ? "Stay Informed" : 
-               "Voice Assistant"}
-            </h1>
+            <h1 className="text-2xl font-bold mb-4">{t(currentStepData.titleKey)}</h1>
 
-            <p className="text-muted-foreground mb-8 leading-relaxed">
-              {currentStep === 0 ? "Your digital health companion. Access your medical records, track medications, and stay connected with your care team." :
-               currentStep === 1 ? "You control who sees your health information. Only share what you want, when you want." :
-               currentStep === 2 ? "Get reminders for medications and appointments. Never miss important health updates." :
-               "Get help using voice commands. Ask about your medications, reports, and more."}
-            </p>
+            <p className="text-muted-foreground mb-8 leading-relaxed">{t(currentStepData.contentKey)}</p>
 
             {/* Settings for relevant steps */}
             {currentStep === 2 && (
               <div className="flex items-center justify-between mb-6 p-4 bg-muted/50 rounded-lg">
-                <span className="text-sm">Enable notifications</span>
+                <span className="text-sm">{t('onboarding.enableNotifications')}</span>
                 <Switch 
                   checked={preferences.notifications}
                   onCheckedChange={(checked) => 
@@ -103,7 +94,7 @@ export const PatientOnboarding = () => {
 
             {currentStep === 3 && (
               <div className="flex items-center justify-between mb-6 p-4 bg-muted/50 rounded-lg">
-                <span className="text-sm">Enable voice assistant</span>
+                <span className="text-sm">{t('onboarding.enableVoice')}</span>
                 <Switch 
                   checked={preferences.voiceAssistant}
                   onCheckedChange={(checked) => 
@@ -132,11 +123,8 @@ export const PatientOnboarding = () => {
           </CardContent>
         </Card>
 
-        <div className="text-center mt-6">
-          <Button variant="ghost" size="sm" className="text-muted-foreground">
-            <Globe className="w-4 h-4 mr-2" />
-            Available in English & हिंदी
-          </Button>
+        <div className="flex justify-center mt-6">
+          <LanguageToggle />
         </div>
       </div>
     </div>

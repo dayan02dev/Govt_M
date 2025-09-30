@@ -1,0 +1,12 @@
+{
+  "nav": {"home": "હોમ", "records": "રેકોર્ડ", "meds": "દવાઓ", "appts": "અપોઇન્ટમેન્ટ", "more": "વધુ"},
+  "actions": {"continue": "ચાલુ રાખો", "confirm": "પુષ્ટિ કરો"},
+  "home": {"carePlan": "મારી કાળજી યોજનાઓ", "today": "આજે", "quick": "ઝડપી કાર્યવાહી", "checkIn": "ચેક-ઇન QR બતાવો", "shareRecords": "રેકોર્ડ શેર કરો"},
+  "appointments": {"bookNew": "નવી અપોઇન્ટમેન્ટ બુક કરો", "facility": "હોસ્પિટલ પસંદ કરો", "doctor": "ડોક્ટર પસંદ કરો", "datetime": "તારીખ અને સમય", "checkIn": "ચેક-ઇન QR"},
+  "records": {"labs": "લેબ ટેસ્ટ", "imaging": "ઇમેજિંગ", "consultations": "કન્સલ્ટેશન", "prescriptions": "પ્રિસ્ક્રિપ્શન", "download": "PDF ડાઉનલોડ"},
+  "voice": {"assistant": "વોઇસ સહાયક", "placeholder": "દવાઓ, રિપોર્ટ અથવા અપોઇન્ટમેન્ટ અંગે પૂછો", "askAssistant": "સહાયકને પૂછો"},
+  "share": {"expiresIn": "લિંકની સમયમર્યાદા", "days": "દિવસ", "link": "શેર લિંક", "qr": "QR"},
+  "checkin": {"subtitle": "હોસ્પિટલ રિસેપ્શન પર આ બતાવો"},
+  "profile": {"name": "નામ", "abha": "આભા"}
+}
+

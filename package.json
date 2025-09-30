@@ -5,10 +5,16 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:doctor": "VITE_DOCTOR_ONLY=1 vite --port 8080 --strictPort --open /my-day",
+    "dev:patient": "VITE_PATIENT_ONLY=1 vite --port 8081 --strictPort --open /patient/home",
+    "dev:both": "npm run dev:doctor & npm run dev:patient",
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "preview:doctor": "vite preview --port 4180 --strictPort --open /my-day",
+    "preview:patient": "vite preview --port 4181 --strictPort --open /patient/home",
+    "preview:both": "npm run preview:doctor & npm run preview:patient"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

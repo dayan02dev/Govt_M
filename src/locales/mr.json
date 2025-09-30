@@ -1,0 +1,12 @@
+{
+  "nav": {"home": "होम", "records": "नोंदी", "meds": "औषधे", "appts": "अपॉइंटमेंट", "more": "अधिक"},
+  "actions": {"continue": "पुढे चला", "confirm": "निश्चित करा"},
+  "home": {"carePlan": "माझी केअर योजना", "today": "आज", "quick": "जलद कृती", "checkIn": "चेक-इन QR दाखवा", "shareRecords": "नोंदी शेअर करा"},
+  "appointments": {"bookNew": "नवीन अपॉइंटमेंट बुक करा", "facility": "रुग्णालय निवडा", "doctor": "डॉक्टर निवडा", "datetime": "दिनांक आणि वेळ", "checkIn": "चेक-इन QR"},
+  "records": {"labs": "लॅब चाचण्या", "imaging": "इमेजिंग", "consultations": "सलाह", "prescriptions": "औषधपत्र", "download": "PDF डाउनलोड"},
+  "voice": {"assistant": "व्हॉइस असिस्टंट", "placeholder": "औषधे, रिपोर्ट किंवा अपॉइंटमेंट बद्दल विचारा", "askAssistant": "असिस्टंटला विचारा"},
+  "share": {"expiresIn": "लिंक वैधता", "days": "दिवस", "link": "शेअर लिंक", "qr": "QR"},
+  "checkin": {"subtitle": "रिसेप्शनला हे दाखवा"},
+  "profile": {"name": "नाव", "abha": "आभा"}
+}
+

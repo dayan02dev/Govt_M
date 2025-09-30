@@ -1,0 +1,12 @@
+{
+  "nav": {"home": "হোম", "records": "রেকর্ড", "meds": "ওষুধ", "appts": "অ্যাপয়েন্টমেন্ট", "more": "আরও"},
+  "actions": {"continue": "চালিয়ে যান", "confirm": "নিশ্চিত করুন"},
+  "home": {"carePlan": "আমার কেয়ার প্ল্যান", "today": "আজ", "quick": "দ্রুত কাজ", "checkIn": "চেক-ইন QR দেখান", "shareRecords": "রেকর্ড শেয়ার করুন"},
+  "appointments": {"bookNew": "নতুন অ্যাপয়েন্টমেন্ট বুক করুন", "facility": "হাসপাতাল বাছুন", "doctor": "ডাক্তার বাছুন", "datetime": "তারিখ ও সময়", "checkIn": "চেক-ইন QR"},
+  "records": {"labs": "ল্যাব টেস্ট", "imaging": "ইমেজিং", "consultations": "পরামর্শ", "prescriptions": "প্রেসক্রিপশন", "download": "PDF ডাউনলোড"},
+  "voice": {"assistant": "ভয়েস অ্যাসিস্ট্যান্ট", "placeholder": "ওষুধ, রিপোর্ট বা অ্যাপয়েন্টমেন্ট সম্পর্কে প্রশ্ন করুন", "askAssistant": "অ্যাসিস্ট্যান্টকে জিজ্ঞাসা করুন"},
+  "share": {"expiresIn": "লিংকের মেয়াদ", "days": "দিন", "link": "শেয়ার লিংক", "qr": "QR"},
+  "checkin": {"subtitle": "হাসপাতালের রিসেপশনে এটি দেখান"},
+  "profile": {"name": "নাম", "abha": "আভা"}
+}
+

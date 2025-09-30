@@ -1,0 +1,12 @@
+{
+  "nav": {"home": "முகப்பு", "records": "பதிவுகள்", "meds": "மருந்துகள்", "appts": "நியமனம்", "more": "மேலும்"},
+  "actions": {"continue": "தொடரவும்", "confirm": "உறுதிசெய்க"},
+  "home": {"carePlan": "என் பராமரிப்பு திட்டம்", "today": "இன்று", "quick": "விரைவு செயல்கள்", "checkIn": "Check-in QR காட்டவும்", "shareRecords": "பதிவுகளை பகிரவும்"},
+  "appointments": {"bookNew": "புதிய நியமனம் பதிவு", "facility": "மருத்துவமனை தேர்வு", "doctor": "மருத்துவர் தேர்வு", "datetime": "தேதி & நேரம்", "checkIn": "Check-in QR"},
+  "records": {"labs": "லேப் சோதனை", "imaging": "இமேஜிங்", "consultations": "ஆலோசனை", "prescriptions": "மருந்து சீட்டு", "download": "PDF பதிவிறக்க"},
+  "voice": {"assistant": "குரல் உதவியாளர்", "placeholder": "மருந்துகள், அறிக்கைகள் அல்லது நியமனம் பற்றி கேளுங்கள்", "askAssistant": "உதவியாளரைக் கேளுங்கள்"},
+  "share": {"expiresIn": "இணைப்பு காலவரம்பு", "days": "நாட்கள்", "link": "பகிர்வு இணைப்பு", "qr": "QR"},
+  "checkin": {"subtitle": "மருத்துவமனை வரவேற்பில் இதை காட்டவும்"},
+  "profile": {"name": "பெயர்", "abha": "ஆபா"}
+}
+
